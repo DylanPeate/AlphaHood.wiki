@@ -28,22 +28,32 @@
 ***
 
 # **Dashboard/Portfolio**
- WIP
+* As a logged-in user:
+   * When I'm on my dashboard, I should be able to clearly see my portfolio of stocks, along with a graph showing me the performance of my portfolio via selectable time frames.
 
 
 ***
 
 # **Asses/Stock Details**
- WIP
+* As a logged-in user, when I visit a stock's detail page I should be able to see all the information pertaining to the stock such as:
+   * Current price
+   * High today
+   * Low today
+   * Information about the company
+   * And more key statistics 
+* I should also see the option to buy shares of the stock, or sell shares if I own any, and have the option to add a stock to one of my watch lists.
 
 
 ***
 
 # **WatchList**
- WIP
+* As a logged-in user, I should be able to create new lists, and view the current lists I have. Within these lists I should be able to rename them and remove certain stocks from them.
 
 
 ***
 
 # **Stock Search**
- WIP
+* As a logged-in user, I should be able to search for any stock via:
+   * The stocks ticker
+   * Or the name of the company
+* Once I click on one of the search results, I should be brought to the corresponding stocks detail page.
