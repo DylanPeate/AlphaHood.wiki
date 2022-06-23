@@ -18,4 +18,5 @@
 ## Asset/Stock Search
 * Users are able to search for stocks using the ticker or the name of the company
 * Search Results is able to show all matching results
+* When a stock is selected, it will bring you to the stock detail page
 
