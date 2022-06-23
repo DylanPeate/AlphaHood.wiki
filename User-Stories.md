@@ -34,7 +34,7 @@
 
 ***
 
-# **Asses/Stock Details**
+# **Assets/Stock Details**
 * As a logged-in user, when I visit a stock's detail page I should be able to see all the information pertaining to the stock such as:
    * Current price
    * High today
