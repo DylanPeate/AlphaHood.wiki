@@ -23,3 +23,27 @@
 * As a logged in user:
   * I want to logout via an easy to find "Logout" button on the navigation bar.
   * After being logged out, we should be redirected to the homepage with my username prefilled in the input box value still there.
+
+
+***
+
+# **Dashboard/Portfolio**
+ WIP
+
+
+***
+
+# **Asses/Stock Details**
+ WIP
+
+
+***
+
+# **WatchList**
+ WIP
+
+
+***
+
+# **Stock Search**
+ WIP
